@@ -55,3 +55,10 @@ test("addTask crée une tâche non terminée", function () {
 
   assert.strictEqual(tasks[4].done, false);
 });
+test("addTask retire les espaces autour du titre", function () {
+  const tasks = defaultTasks();
+
+  addTask(tasks, " Réviser la CI ");
+
+  assert.strictEqual(tasks[4].title, "Réviser la CI");
+});

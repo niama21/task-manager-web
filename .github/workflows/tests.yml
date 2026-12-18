@@ -2,7 +2,7 @@ name: Tests automatiques
 
 on:
   push:
-    branches: [main]
+    branches: [main, feature/test-espaces]
   pull_request:
     branches: [main]
 
